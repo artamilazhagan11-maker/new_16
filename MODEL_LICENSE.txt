@@ -1,9 +1,1 @@
-ROADCOUNT Linear uses MediaPipe EfficientDet-Lite0 INT8 vehicle/object detection model.
-
-Model repository: https://huggingface.co/litert-community/MediaPipe-ObjectDetector-EfficientDet-Lite0
-Model license: Apache License 2.0
-Model SHA-256: 0720bf247bd76e6594ea28fa9c6f7c5242be774818997dbbeffc4da460c723bb
-
-The model is downloaded from Google's MediaPipe model bucket during build. The source ZIP does not contain the model binary; the build script verifies the checksum before including it in the APK.
-
-The application source code in this project is provided for development and testing. The bundled model's license and terms remain those of its upstream publisher.
+The EfficientDet-Lite0 INT8 model is downloaded during the Gradle build from the official MediaPipe model URL and verified against SHA-256 0720bf247bd76e6594ea28fa9c6f7c5242be774818997dbbeffc4da460c723bb. The model is distributed under Apache License 2.0. See https://www.apache.org/licenses/LICENSE-2.0
