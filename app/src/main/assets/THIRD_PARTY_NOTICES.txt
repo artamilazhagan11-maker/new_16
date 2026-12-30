@@ -1,0 +1,10 @@
+ROADCOUNT Linear includes the MediaPipe EfficientDet-Lite0 INT8 object-detection model at build time.
+
+Upstream model: https://huggingface.co/litert-community/MediaPipe-ObjectDetector-EfficientDet-Lite0
+Original model publisher/provenance: Google MediaPipe model artifact; byte-identical mirror documented by LiteRT Community.
+Model license: Apache License, Version 2.0.
+Model checksum: 0720bf247bd76e6594ea28fa9c6f7c5242be774818997dbbeffc4da460c723bb
+
+The model is a general COCO object detector, not a dedicated Indian traffic classifier. The model's license and upstream notices apply to the model binary bundled into the APK.
+
+Apache License 2.0 text: https://www.apache.org/licenses/LICENSE-2.0

@@ -1,0 +1,272 @@
+{
+  "basis": "IRC:9-2022 core classes 01-26; cycle rickshaw (27) and Other/unknown (99) are supplementary application classes.",
+  "classes": [
+    {
+      "code": "01",
+      "label": "Two-wheeler",
+      "subtypes": [
+        "Motorcycle",
+        "Scooter",
+        "Moped",
+        "Electric two-wheeler",
+        "Motorised bicycle",
+        "Unspecified"
+      ]
+    },
+    {
+      "code": "02",
+      "label": "Three-wheeler (passenger auto)",
+      "subtypes": [
+        "Auto-rickshaw",
+        "Electric passenger rickshaw",
+        "Shared passenger auto (3W)",
+        "Unspecified"
+      ]
+    },
+    {
+      "code": "03",
+      "label": "Car / van / jeep",
+      "subtypes": [
+        "Hatchback",
+        "Sedan",
+        "SUV",
+        "MUV / MPV",
+        "Jeep",
+        "Passenger van",
+        "Taxi",
+        "Government / defence car",
+        "Unspecified"
+      ]
+    },
+    {
+      "code": "04",
+      "label": "Shared auto (4-wheeler)",
+      "subtypes": [
+        "Four-wheeler shared passenger vehicle",
+        "Unspecified"
+      ]
+    },
+    {
+      "code": "05",
+      "label": "Bus (2-axle)",
+      "subtypes": [
+        "Standard bus",
+        "City bus",
+        "Intercity / coach",
+        "School bus",
+        "Institutional bus",
+        "Unspecified"
+      ]
+    },
+    {
+      "code": "06",
+      "label": "Bus (3-axle)",
+      "subtypes": [
+        "3-axle standard bus",
+        "3-axle coach",
+        "Unspecified"
+      ]
+    },
+    {
+      "code": "07",
+      "label": "Mini-bus",
+      "subtypes": [
+        "Mini-bus",
+        "Tempo traveller",
+        "Unspecified"
+      ]
+    },
+    {
+      "code": "08",
+      "label": "Ambulance / fire / funeral",
+      "subtypes": [
+        "Ambulance",
+        "Fire engine",
+        "Funeral vehicle",
+        "Unspecified"
+      ]
+    },
+    {
+      "code": "09",
+      "label": "Truck (2-axle rigid)",
+      "subtypes": [
+        "2-axle rigid goods truck",
+        "Unspecified"
+      ]
+    },
+    {
+      "code": "10",
+      "label": "Truck (3-axle rigid)",
+      "subtypes": [
+        "3-axle rigid truck",
+        "Unspecified"
+      ]
+    },
+    {
+      "code": "11",
+      "label": "Truck (4-axle rigid)",
+      "subtypes": [
+        "4-axle rigid truck",
+        "Unspecified"
+      ]
+    },
+    {
+      "code": "12",
+      "label": "Truck (5-axle rigid)",
+      "subtypes": [
+        "5-axle rigid truck",
+        "Unspecified"
+      ]
+    },
+    {
+      "code": "13",
+      "label": "Truck (5+ axle rigid)",
+      "subtypes": [
+        "Rigid truck with more than 5 axles",
+        "Unspecified"
+      ]
+    },
+    {
+      "code": "14",
+      "label": "Truck (3-axle trailer)",
+      "subtypes": [
+        "3-axle trailer / articulated combination",
+        "Unspecified"
+      ]
+    },
+    {
+      "code": "15",
+      "label": "Truck (4-axle trailer)",
+      "subtypes": [
+        "4-axle trailer / articulated combination",
+        "Unspecified"
+      ]
+    },
+    {
+      "code": "16",
+      "label": "Truck (5-axle trailer)",
+      "subtypes": [
+        "5-axle trailer / articulated combination",
+        "Unspecified"
+      ]
+    },
+    {
+      "code": "17",
+      "label": "Truck (5+ axle trailer)",
+      "subtypes": [
+        "More than 5-axle trailer / articulated combination",
+        "Unspecified"
+      ]
+    },
+    {
+      "code": "18",
+      "label": "HCM / EME",
+      "subtypes": [
+        "Excavator",
+        "Backhoe loader",
+        "Wheel loader",
+        "Bulldozer",
+        "Motor grader",
+        "Road roller",
+        "Paver",
+        "Mobile crane",
+        "Other HCM / EME"
+      ]
+    },
+    {
+      "code": "19",
+      "label": "LCV (4-tyre)",
+      "subtypes": [
+        "4-tyre LCV",
+        "Pickup / utility pickup",
+        "Unspecified"
+      ]
+    },
+    {
+      "code": "20",
+      "label": "LCV (6-tyre)",
+      "subtypes": [
+        "6-tyre LCV",
+        "Unspecified"
+      ]
+    },
+    {
+      "code": "21",
+      "label": "LCV Type-3 / goods carrier auto",
+      "subtypes": [
+        "Goods carrier auto",
+        "3-wheeler cargo carrier",
+        "Unspecified"
+      ]
+    },
+    {
+      "code": "22",
+      "label": "Mini-LCV",
+      "subtypes": [
+        "Mini-LCV",
+        "Small goods van",
+        "Compact pickup",
+        "Unspecified"
+      ]
+    },
+    {
+      "code": "23",
+      "label": "Tractor",
+      "subtypes": [
+        "Agricultural tractor",
+        "Industrial tractor",
+        "Unspecified"
+      ]
+    },
+    {
+      "code": "24",
+      "label": "Tractor-trailer",
+      "subtypes": [
+        "Tractor with one trailer",
+        "Tractor with multiple trailers",
+        "Unspecified"
+      ]
+    },
+    {
+      "code": "25",
+      "label": "Cycle / bicycle",
+      "subtypes": [
+        "Bicycle",
+        "Electric-assisted cycle",
+        "Unspecified"
+      ]
+    },
+    {
+      "code": "26",
+      "label": "Hand-drawn / animal-drawn cart",
+      "subtypes": [
+        "Hand cart",
+        "Bullock cart",
+        "Horse-drawn cart",
+        "Other animal-drawn cart"
+      ]
+    },
+    {
+      "code": "27",
+      "label": "Cycle rickshaw (supplementary)",
+      "subtypes": [
+        "Passenger cycle rickshaw",
+        "Cargo cycle rickshaw"
+      ]
+    },
+    {
+      "code": "99",
+      "label": "Other / unclear / occluded",
+      "subtypes": [
+        "Other / unclassified",
+        "Partially occluded",
+        "Unclear"
+      ]
+    }
+  ],
+  "optional_attributes": [
+    "EV status",
+    "vehicle use/service",
+    "government/defence/toll-exempt status where visually verified"
+  ]
+}
